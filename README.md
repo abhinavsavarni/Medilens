@@ -1,12 +1,12 @@
 # MediLens
 
 <p align="center">
-  <img src="/public/logo192.png" alt="MediLens Logo" width="80" />
+  <img src="client/public/logo192.png" alt="MediLens Logo" width="80" />
 </p>
 
 <p align="center">
   <b>AI-powered medical chat assistant</b><br/>
-  Modern, responsive, and ready for real-world use.
+  Modern, responsive, and built with React and Express.
 </p>
 
 ---
@@ -21,14 +21,11 @@
 
 ---
 
-## 🚀 Demo
-![MediLens Demo](./demo-screenshot.png)
-
----
-
 ## 🛠️ Tech Stack
 - React (frontend)
 - Node.js + Express (backend, runs on port **5001**)
+- Perplexity Sonar (`sonar-pro`) for chat answers
+- Google Cloud Vision to read text from uploaded images
 - MongoDB (database)
 - JWT authentication
 - Modern CSS (flexbox, grid, CSS variables)
@@ -51,10 +48,12 @@ $ cd ../server
 $ npm install
 $ node index.js
 ```
-- The server runs on [http://localhost:5001](http://localhost:5001) and requires MongoDB running locally or a connection string in your environment.
+- The server runs on [http://localhost:5001](http://localhost:5001) and needs a `server/.env` with `MONGO_URI`, `JWT_SECRET`, `PPLX_API_KEY`, `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`, plus Google Cloud credentials for image uploads.
 - The client runs on [http://localhost:3000](http://localhost:3000)
 
 ---
+
+> MediLens is a demo project, not medical advice.
 
 ## 🤝 Contributing
 Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
